@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR" translate="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="format-detection" content="telephone=no, address=no, email=no">
+<meta name="google" content="notranslate">
+<title>App CIOT — Vinculação de Manifestos</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="notranslate" spellcheck="false">
+<aside class="sidebar" id="sidebar">
+  <div class="brand">
+    <div class="brand-logo">CI</div>
+    <div class="brand-text">
+      <strong>App CIOT</strong>
+      <small>Vinculação de Manifestos</small>
+    </div>
+  </div>
+  <nav class="nav">
+    <a href="#/dashboard" class="nav-link active" data-nav="dashboard">Dashboard</a>
+    <a href="#/mapas" class="nav-link" data-nav="mapas">Mapas</a>
+    <a href="#/motoristas" class="nav-link" data-nav="motoristas">Motoristas</a>
+    <a href="#/relatorios" class="nav-link" data-nav="relatorios">Relatórios</a>
+  </nav>
+  <div class="sidebar-foot">
+    <div class="db-status" id="dbStatus">Banco: vazio</div>
+    <button class="btn btn-sm btn-outline w-100" id="btnExport">Exportar backup (.json)</button>
+    <button class="btn btn-sm btn-outline w-100" id="btnImport">Importar backup (.json)</button>
+    <input type="file" id="fileImport" accept=".json" hidden>
+  </div>
+</aside>
+
+<main class="main">
+  <header class="topbar">
+    <button class="burger" id="btnBurger" title="Menu">☰</button>
+    <div class="topbar-title" id="topbarTitle">Dashboard</div>
+    <div class="topbar-actions">
+      <span class="badge badge-dim" id="badgeCount">—</span>
+    </div>
+  </header>
+
+  <section class="content" id="app">
+    <!-- Renderizado por app.js -->
+  </section>
+</main>
+
+<!-- Modal genérico -->
+<div class="modal-backdrop" id="modalBackdrop" hidden>
+  <div class="modal" id="modalBox"></div>
+</div>
+
+<!-- Área de impressão -->
+<div id="print-area"></div>
+
+<script src="lib/papaparse.min.js"></script>
+<script src="lib/xlsx.full.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

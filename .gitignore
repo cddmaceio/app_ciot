@@ -1,0 +1,5 @@
+# dados sensíveis / arquivos de apoio não versionados
+*.csv
+*.xlsx
+*.xls
+~$*
